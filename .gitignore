@@ -1,0 +1,11 @@
+.env
+__pycache__/
+*.pyc
+.pytest_cache/
+chroma_data/
+qdrant_storage/
+node_modules/
+dist/
+last_trace.json
+eval_report.csv
+*.egg-info/

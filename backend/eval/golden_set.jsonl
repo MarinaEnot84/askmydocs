@@ -1,0 +1,20 @@
+{"question": "Как запустить backend?", "expected_substring": "uvicorn"}
+{"question": "Где хранятся эмбеддинги?", "expected_substring": "Qdrant"}
+{"question": "Какая модель используется для эмбеддингов?", "expected_substring": "MiniLM"}
+{"question": "Что такое hybrid search?", "expected_substring": "RRF"}
+{"question": "Как обеспечивается мультитенантность?", "expected_substring": "tenant_id"}
+{"question": "Какой порт использует gRPC в Qdrant?", "expected_substring": "6334"}
+{"question": "Какой порт использует REST в Qdrant?", "expected_substring": "6333"}
+{"question": "Какой порт у FastAPI по умолчанию?", "expected_substring": "8000"}
+{"question": "Что такое HNSW?", "expected_substring": "HNSW"}
+{"question": "Какая квантизация используется в Qdrant?", "expected_substring": "INT8"}
+{"question": "Что хранится в payload точки Qdrant?", "expected_substring": "source"}
+{"question": "Что такое recall@k?", "expected_substring": "recall@k"}
+{"question": "Что такое faithfulness?", "expected_substring": "faithfulness"}
+{"question": "Что такое LLM-as-judge?", "expected_substring": "LLM-as-judge"}
+{"question": "Что такое MCP?", "expected_substring": "Model Context Protocol"}
+{"question": "Какая модель используется для sparse-эмбеддингов?", "expected_substring": "BM25"}
+{"question": "Что такое RRF?", "expected_substring": "Reciprocal Rank Fusion"}
+{"question": "Какой сервис используется для трейсинга LLM?", "expected_substring": "LangSmith"}
+{"question": "Что такое prompt injection?", "expected_substring": "prompt injection"}
+{"question": "Где хранится история eval-прогонов?", "expected_substring": "SQLite"}
